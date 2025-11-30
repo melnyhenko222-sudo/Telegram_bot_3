@@ -4,7 +4,7 @@ from aiogram.types import ParseMode
 from aiogram.utils import executor
 
 # Токен бота, який дає BotFather
-API_TOKEN = 'YOUR_TELEGRAM_BOT_TOKEN'
+API_TOKEN = '8530525331:AAE9BvokXk9UcFBtvJRKZN0K1hWAraKY7po'
 
 # Налаштування логування
 logging.basicConfig(level=logging.INFO)
